@@ -1,3 +1,4 @@
+import Link from "next/link";
 export default function Home() {
  const nombreStagiaires = 7;
  const presents = 7;
@@ -29,12 +30,16 @@ export default function Home() {
  <section className="panel">
  <h2>Activités prévues</h2>
  <ul className="activites">
+ <li> Creation d'une route components</li>
  <li>Apprentissage de Git et GitHub</li>
  <li>Introduction à Next.js</li>
  <li>Création du projet de gestion des stagiaires</li>
  <li>Préparation du cahier des charges</li>
  </ul>
  </section>
+    <Link className="lien" href="/stagiaires">
+         Voir les stagiaires
+    </Link>
  <footer className="pied-page">
  Stage académique KIROVA - 2026 / Monthe Ahmed Idriss Adam
  </footer>

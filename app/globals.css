@@ -1,110 +1,57 @@
-:root {
- --kirova-bleu: #1d3565;
- --kirova-orange: #000000;
- --fond: #f4f6f9;
- --texte: #172033;
- --blanc: #ffffff;
-}
 * {
- box-sizing: border-box;
+  box-sizing: border-box;
 }
-html {
- scroll-behavior: smooth;
-}
+
 body {
- margin: 0;
- font-family: Arial, Helvetica, sans-serif;
- background-color: var(--fond);
- color: var(--texte);
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #000000;
 }
+
 main {
- width: 92%;
- max-width: 1050px;
- margin: 40px auto;
+  width: 90%;
+  max-width: 1000px;
+  margin: 40px auto;
 }
-.hero {
- padding: 38px 32px;
- margin-bottom: 24px;
- color: var(--blanc);
- background: linear-gradient(
- 135deg,
- var(--kirova-bleu),
- #2d4d88
- );
- border-radius: 16px;
- border-bottom: 5px solid var(--kirova-orange);
+
+header,
+section {
+  background-color: rgba(255, 255, 255, 0.645);
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 12px;
 }
-.hero h1 {
- margin: 6px 0 10px;
- font-size: 36px;
-}
-.hero p {
- margin: 0;
-}
-.sur-titre {
- color: #ffd2b5;
- font-weight: bold;
- text-transform: uppercase;
- letter-spacing: 1px;
-}
-.panel {
- padding: 28px;
- margin-bottom: 22px;
- background-color: var(--blanc);
- border-radius: 14px;
- box-shadow: 0 8px 24px rgba(29, 53, 101, 0.08);
-}
-.panel h2 {
- margin-top: 0;
- color: var(--kirova-bleu);
-}
+
 .statistiques {
- display: flex;
- gap: 18px;
- flex-wrap: wrap;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
 }
+
 .carte {
- flex: 1;
- min-width: 190px;
- padding: 22px;
- border: 1px solid #e1e6ef;
- border-radius: 12px;
- border-top: 4px solid var(--kirova-orange);
+  flex: 1;
+  min-width: 180px;
+  border: 1px solid #dddddd;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 10px;
 }
+
 .carte h3 {
- margin: 0 0 12px;
- color: var(--kirova-bleu);
+  margin-top: 0;
 }
-.carte p {
- margin: 0;
- font-size: 34px;
- font-weight: bold;
- color: var(--kirova-orange);
+
+.carte .nombre {
+  font-size: 30px;
+  font-weight: bold;
 }
-.activites {
- margin: 0;
- padding-left: 22px;
- line-height: 1.9;
-}
-.pied-page {
- padding: 18px;
- text-align: center;
- color: #667085;
-}
-@media (max-width: 650px) {
- main {
- margin: 20px auto;
- }
- .hero {
- padding: 28px 22px;
- }
- .hero h1 {
- font-size: 28px;
- }
- .panel {
- padding: 22px;
- }
- .statistiques {
- flex-direction: column;
- }
+
+.lien {
+  display: inline-block;
+  padding: 10px 16px;
+  background: #000000;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
 }
